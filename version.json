@@ -1,5 +1,5 @@
 {
-  "version": "6.2.5",
+  "version": "6.3",
   "url": "https://github.com/Chatran666/auditoria-techos/raw/main/Auditoria_Techos.zip",
-  "notes": "Corregido: la música de «Acerca de» se cortaba a los pocos segundos.\nSin exhibir: el PDF sale sin fotos por defecto; casilla «PDF con fotos» para incluirlas."
+  "notes": "Sin exhibir: nuevo nivel «familia» (ej. SET COMEDOR CAÑO, SILLAS CAÑO) para elegir solo los sets.\nSe puede destildar cualquier subrubro o familia aunque el rubro esté tildado.\nTocando una etiqueta se abre el árbol en ese lugar; botón «Ver todos los subrubros».\nFiltro por atributo (BA, FM, FS…) y columna de atributo en la tabla, el Excel y el PDF."
 }
