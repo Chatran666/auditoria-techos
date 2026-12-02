@@ -1,5 +1,5 @@
 {
-  "version": "6.3",
+  "version": "6.3.1",
   "url": "https://github.com/Chatran666/auditoria-techos/raw/main/Auditoria_Techos.zip",
-  "notes": "Sin exhibir: nuevo nivel «familia» (ej. SET COMEDOR CAÑO, SILLAS CAÑO) para elegir solo los sets.\nSe puede destildar cualquier subrubro o familia aunque el rubro esté tildado.\nTocando una etiqueta se abre el árbol en ese lugar; botón «Ver todos los subrubros».\nFiltro por atributo (BA, FM, FS…) y columna de atributo en la tabla, el Excel y el PDF."
+  "notes": "Muchas más fotos de productos: ahora se ven las de casi todos los productos de la web de Easy.\nLas fotos cargan más rápido (en la tabla, la ventana del producto y el PDF)."
 }
